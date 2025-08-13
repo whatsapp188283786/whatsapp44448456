@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acessar Link</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: white;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        max-width: 320px;
+        text-align: center;
+    }
+    ol { text-align: left; padding-left: 20px; }
+    a { text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="card" id="instructions">
+    <h2>Para acessar o link, siga estes dois passos simples:</h2>
+    <ol>
+        <li>Toque nos três pontos (…) no canto superior direito</li>
+        <li>Depois toque em <a href="#">"Abrir no navegador"</a></li>
+    </ol>
+</div>
+
+<script>
+    // Detecta se está dentro de um navegador de app
+    function isInAppBrowser() {
+        const ua = navigator.userAgent || navigator.vendor || window.opera;
+        return /FBAN|FBAV|Instagram|Line|Twitter|LinkedIn|Snapchat|TikTok/i.test(ua);
+    }
+
+    if (!isInAppBrowser()) {
+        // Redireciona para o grupo do WhatsApp
+        window.location.href = "https://chat.whatsapp.com/LHbfkrITXHvICiDn8NnnLv?mode=ems_copy_t";
+    }
+</script>
+
+</body>
+</html>
